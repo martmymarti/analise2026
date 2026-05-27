@@ -5,3 +5,4 @@ if genero =="M" and idade >=18:
 else:
     print("Não apto a se alistar")
     print("teste")
+    print("teste2")

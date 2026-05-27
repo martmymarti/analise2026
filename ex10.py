@@ -4,4 +4,4 @@ md = (v1+v2)/2
 if md > 5:
     print(f"Aluno aprovado com média {md}") 
 else: 
-        print(f"Aluno em recuperação co média {md}")
+        print(f"Aluno em recuperação com média {md}")
